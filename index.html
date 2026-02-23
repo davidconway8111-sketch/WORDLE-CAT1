@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wordle‑Cat Game Clone</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>WORDLE‑CAT</h1>
+        <p>Guess the 5‑letter word!</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Game grid -->
+        <div id="gameGrid" class="grid"></div>
+
+        <!-- Onscreen keyboard -->
+        <div id="keyboard" class="keyboard"></div>
+
+        <!-- Stats modal -->
+        <div id="statsModal" class="modal hidden">
+            <h2>Statistics</h2>
+            <p id="statsText"></p>
+            <button id="closeStats">Close</button>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button id="newGame">New Game</button>
+            <button id="showStats">Show Stats</button>
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        Play inspired by Wordle‑Cat.cat 🔤
+        <br />
+        <a href="https://wordle-cat.cat/" target="_blank">Play the original Wordle‑Cat</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
